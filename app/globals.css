@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ground: #f5f6f9;
+  --surface: #ffffff;
+  --surface-2: #eef0f6;
+  --ink: #14181f;
+  --ink-2: #4a5262;
+  --ink-3: #838c9e;
+  --line: #e1e5ee;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Drag-and-drop affordances */
+.drop-target {
+  outline: 2px dashed #2c3fa6;
+  outline-offset: -2px;
+  background: #eef0f6;
+}
+.drop-invalid {
+  outline: 2px dashed #c0392b;
+  outline-offset: -2px;
+  background: #f7e3e0;
+}
+.dragging {
+  opacity: 0.5;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cdd3e0;
+  border-radius: 5px;
+}
